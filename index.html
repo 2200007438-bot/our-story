@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0, maximum-scale=1.0"
+    >
+
+    <meta
+        name="theme-color"
+        content="#17132b"
+    >
+
+    <title>Our Story</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NỀN TRANG -->
+    <div class="background">
+
+        <div class="stars"></div>
+
+        <!-- KHUNG CHÍNH -->
+        <main class="app">
+
+            <!-- PHẦN TIÊU ĐỀ -->
+            <header class="hero">
+
+                <div class="small-heart">♡</div>
+
+                <p class="eyebrow">
+                    OUR LITTLE STORY
+                </p>
+
+                <h1>
+                    Cùng nhìn lại
+                    <span>quá trình mình quen nhau</span>
+                </h1>
+
+                <p class="subtitle">
+                    Từ một lần vô tình gặp nhau...
+                    đến một câu chuyện vẫn đang được viết tiếp.
+                </p>
+
+            </header>
+
+
+            <!-- KHUNG VIDEO -->
+            <section class="video-section">
+
+                <div class="video-card">
+
+                    <video
+                        id="storyVideo"
+                        controls
+                        playsinline
+                        preload="metadata"
+                    >
+                        <source
+                            src="assets/video/our-story-web.mp4"
+                            type="video/mp4"
+                        >
+
+                        Trình duyệt của bạn không hỗ trợ video.
+                    </video>
+
+                </div>
+
+                <p class="video-caption">
+                    ✦ Một câu chuyện nhỏ của chúng ta ✦
+                </p>
+
+            </section>
+
+
+            <!-- NÚT MỞ THƯ -->
+            <section class="letter-section">
+
+                <button
+                    id="openLetterBtn"
+                    class="letter-button"
+                    type="button"
+                >
+                    <span class="letter-icon">💌</span>
+
+                    <span>
+                        Mở lá thư
+                    </span>
+                </button>
+
+            </section>
+
+
+            <!-- DÒNG CUỐI -->
+            <footer>
+
+                <p>
+                    ♡ Câu chuyện vẫn đang được viết tiếp...
+                </p>
+
+            </footer>
+
+        </main>
+
+    </div>
+
+
+    <!-- HỘP THƯ POPUP -->
+    <div
+        id="letterModal"
+        class="letter-modal"
+        aria-hidden="true"
+    >
+
+        <div class="letter-overlay"></div>
+
+        <div class="letter-card">
+
+            <button
+                id="closeLetterBtn"
+                class="close-letter"
+                type="button"
+                aria-label="Đóng thư"
+            >
+                ×
+            </button>
+
+            <div class="letter-decoration">
+                ✦ ♡ ✦
+            </div>
+
+            <p class="letter-greeting">
+                Chào chị bé,
+            </p>
+
+            <div class="letter-content">
+
+                <p>
+                    Cảm ơn chị vì đã xuất hiện vào một khoảng thời gian
+                    mà em cứ nghĩ cuộc sống của mình sẽ lặng lẽ trôi qua như thế.
+                </p>
+
+                <p>
+                    Từ khi có chị, mọi thứ bỗng nhiều màu sắc hơn một chút.
+                </p>
+
+                <p>
+                    Cứ ngỡ trái tim đã ngủ yên,
+                    vậy mà sự nghiêm túc của chị khiến em rung động,
+                    sự quan tâm của chị lại khiến em muốn yêu
+                    và được yêu một người.
+                </p>
+
+                <p>
+                    Có lẽ ở hiện tại,
+                    em vẫn chưa thể cho chị những điều chị mong muốn,
+                    cũng chưa thể yêu chị theo cách mà em mong mình có thể.
+                </p>
+
+                <p>
+                    Vì vậy, em vẫn còn phải cố gắng rất nhiều.
+                </p>
+
+                <p>
+                    Em chỉ mong rằng đến một ngày,
+                    khi cả em và chị đều có được những điều
+                    mình đang cố gắng hướng tới...
+                </p>
+
+                <p class="letter-ending">
+                    thì trong câu chuyện của chúng ta,
+                    vẫn còn hai chữ:
+                    <strong>“chúng ta.”</strong>
+                </p>
+
+            </div>
+
+            <div class="letter-bottom">
+                ♡
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
